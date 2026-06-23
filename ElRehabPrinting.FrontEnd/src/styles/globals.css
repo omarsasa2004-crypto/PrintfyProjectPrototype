@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 210 40% 98%;
+    --foreground: 244 46% 20%;
+    --muted: 220 20% 95%;
+    --muted-foreground: 215 16% 47%;
+    --accent: 270 100% 97%;
+    --accent-foreground: 272 74% 39%;
+    --primary: 272 74% 47%;
+    --primary-foreground: 0 0% 100%;
+    --destructive: 0 72% 50%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 214 32% 91%;
+    --input: 214 32% 91%;
+    --ring: 272 74% 47%;
+    --radius: 0.75rem;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    direction: rtl;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: "Cairo", "IBM Plex Sans Arabic", "Segoe UI", Tahoma, Arial, sans-serif;
+    background:
+      radial-gradient(circle at top right, rgba(124, 34, 206, 0.08), transparent 28rem),
+      linear-gradient(180deg, #f8fafc 0%, #eef2f7 100%);
+  }
+
+  button, input, select, textarea {
+    font: inherit;
+  }
+
+  ::selection {
+    background: rgba(124, 34, 206, 0.18);
+  }
+}
+
+@layer components {
+  .page-shell {
+    @apply grid gap-5;
+  }
+
+  .page-hero {
+    @apply overflow-hidden rounded-xl border bg-white shadow-sm;
+    box-shadow: 0 16px 40px rgba(30, 27, 75, 0.06);
+  }
+
+  .surface-card {
+    @apply rounded-xl border bg-white shadow-sm;
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.05);
+  }
+
+  .admin-table-wrap {
+    @apply overflow-hidden rounded-xl border bg-white shadow-sm;
+  }
+}
